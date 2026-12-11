@@ -6,10 +6,7 @@ Kişisel YZ etmenleri ve asistanları için yeniden kullanılabilir beceri (`SKI
 
 Beceriler her biri kendi `SKILL.md` dosyasına sahip klasörler altında tutulur. Mevcut bezeriler:
 
+- [Editorial Review](./editorial-review/)
+- [Fact and Argument Check](./fact-and-argument-check/)
 - [Metin Değerlendirme](./metin-degerlendirme/)
-
-```text
-.
-├── README.md
-└── metin-degerlendirme/
-    └── SKILL.md
+- [Proofreading Cleanup](./proofreading-cleanup/)
