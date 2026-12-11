@@ -1,10 +1,10 @@
-# Skills
+# Beceriler
 
-Kişisel AI agent'lar ve asistanlar için yeniden kullanılabilir beceri (`SKILL.md`) koleksiyonu.
+Kişisel YZ etmenleri ve asistanları için yeniden kullanılabilir beceri (`SKILL.md`) koleksiyonu.
 
 ## Dizin Yapısı
 
-Beceriler her biri kendi `SKILL.md` dosyasına sahip klasörler altında tutulur. Mevcut skiller:
+Beceriler her biri kendi `SKILL.md` dosyasına sahip klasörler altında tutulur. Mevcut bezeriler:
 
 - [Metin Değerlendirme](./metin-degerlendirme/)
 
