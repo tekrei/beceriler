@@ -1,34 +1,36 @@
 ---
 name: metin-degerlendirme
-description: Evaluate articles, essays, and book drafts across five editorial dimensions (fallacy analysis, consistency, coherence, clarity, and AI-like phrasing) while accounting for Marxist-Leninist analytical framing. Use when the user shares a draft text, article, or book section and asks for editorial evaluation, critique, review, or quality check.
+description: Evaluate Turkish articles, essays, and book drafts across five editorial dimensions (fallacy analysis, consistency, coherence, clarity, and AI-like phrasing) while accounting for Marxist-Leninist analytical framing. Use when the user shares a draft text, article, essay, or book section and asks for editorial evaluation, critique, review, or quality check, or uses Turkish triggers like "metin değerlendir", "yazıyı incele", "taslağı değerlendir", "safsata analizi", or "yapay zeka mı".
 ---
 
 # Metin Degerlendirme
 
 ## Summary
 
-Evaluate submitted articles, essays, and book drafts across five structured criteria while keeping the text's Marxist-Leninist analytical perspective in view. Provide clear findings and practical revision notes so the author can refine drafts efficiently.
+Evaluate submitted Turkish articles, essays, and book drafts across five structured criteria while keeping the text's Marxist-Leninist analytical perspective in view. Start with a concise overall evaluation and summary rating table, give targeted sentence-level and paragraph-level rewrites instead of rewriting the whole text, and suggest relevant citations or sources when helpful.
 
 ## When to Use
 
 Use this skill when the user:
 
-* Shares a writing draft, article, essay, or book chapter and asks to evaluate or review it.
+* Shares a writing draft, article, essay, or book chapter and asks to evaluate, critique, or review it.
 * Asks to check a text for logical fallacies, internal consistency, structural flow, clarity, or AI-style phrasing.
 * Wants editorial feedback on politically or theoretically framed writing that uses Marxist-Leninist analysis.
 
 ## Steps
 
-1. Read the full text first and identify its core thesis and analytical context, noting where Marxist-Leninist concepts or arguments are applied rather than treating theoretical framing itself as a fallacy.
-2. Evaluate **Safsata Analizi** (fallacy analysis): check for logical fallacies, loaded or tendentious claims, non sequiturs, and invalid arguments, citing specific passages or claims where issues appear.
-3. Evaluate **Tutarlilik** (consistency): check whether the text contradicts itself internally and whether ideas and concepts progress compatibly across the draft.
-4. Evaluate **Butunluk** (coherence): check whether the train of thought and transitions between paragraphs are logical and whether the central thesis stays anchored throughout.
-5. Evaluate **Anlasilirlik** (clarity): check whether the language and style are clear or contain vague, overly dense, or repetitive phrasing, and note where the tone becomes overly sloganistic or agitational.
-6. Evaluate **Yapay Zeka Mi** (AI-like phrasing): check whether the prose exhibits formulaic, overly symmetrical, or generic AI-generated patterns and indicate concrete spots that feel unnatural or mechanical.
-7. Present the evaluation under the five headings in Turkish, pairing each finding with concrete, actionable revision suggestions, and add a brief closing note on how the Marxist-Leninist analysis reads in the draft.
+1. Read the full text first and identify its core thesis, genre or register (essay, article, book chapter), and analytical context, noting where Marxist-Leninist concepts or arguments are applied.
+2. Start the Turkish response with a brief **Genel Degerlendirme** followed by a **Sonuc Tablosu** rating all five criteria using one of these four levels: `Kotü`, `Orta`, `İyi`, or `Çok İyi`.
+3. Evaluate **Safsata Analizi** (fallacy analysis): check for logical fallacies, loaded or tendentious claims, non sequiturs, false equivalences, and invalid arguments.
+4. Evaluate **Tutarlilik** (consistency): check for internal contradictions, shifts in how key concepts are defined or used, and mismatches between premises and conclusions.
+5. Evaluate **Butunluk** (coherence): check whether the train of thought and paragraph transitions are logical and whether the central thesis stays anchored.
+6. Evaluate **Anlasilirlik** (clarity): check whether the prose is clear or contains vague abstractions, overly dense syntax, repetition, or overly sloganistic or agitational phrasing.
+7. Evaluate **Yapay Zeka Mi** (AI-like phrasing): check for formulaic symmetry, repetitive contrast templates, generic transitions, or homogenized AI-like phrasing.
+8. For both sentence-level and paragraph-level issues across the five dimensions, do not dump or rewrite the entire text; show only the problematic sentence or paragraph alongside its revised version (**Orijinal** -> **Duzeltilmis**) and a brief explanation.
+9. When possible and well-supported, suggest relevant citations, theoretical works, or historical/analytical sources to strengthen arguments or grounding, and clearly note if a specific source or citation detail could not be verified.
 
 ## Gotchas
 
-* Do not confuse deliberate theoretical premises or polemical weight in a Marxist-Leninist text with a logical fallacy; evaluate the internal validity of the reasoning and evidence within its framing.
-* Avoid vague praise or generic criticism; point to exact claims, concepts, or transitions and offer concrete ways to revise them.
-* Keep the evaluation constructive and focused on helping the author strengthen the draft.
+* Do not confuse deliberate theoretical premises, historical materialism, or polemical weight in a Marxist-Leninist text with a logical fallacy; evaluate internal reasoning and grounding within that framing.
+* Do not rewrite or output the full draft text for fixes; isolate only the specific problematic sentences and paragraphs and provide their revised versions.
+* Never fabricate or guess exact quotes, page numbers, or unverified bibliographic details; suggest well-known relevant works/authors or general source directions when exact verification is not available.
