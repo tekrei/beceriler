@@ -12,4 +12,3 @@ Beceriler her biri kendi `SKILL.md` dosyasına sahip klasörler altında tutulur
 └── skills/
     └── metin-degerlendirme/
         └── SKILL.md
-    # [Diğer beceriler buraya eklenebilir]
